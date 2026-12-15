@@ -1,0 +1,82 @@
+{
+  "snapshot_JST": "2026-12-15",
+  "suite": "libero_10",
+  "training_seed": 0,
+  "trials_per_task": 5,
+  "source_artifact": "結果まとめ_訂正注記付き.md",
+  "source_sha256": "10996466ec37265e04098b3c829f416c37c7212d001a1d095d29fe62a7372819",
+  "conditions": [
+    {
+      "condition": "original_M1",
+      "success_count": 26,
+      "trials": 50,
+      "success_rate": 0.52,
+      "unused_same_task_demo_Action_MSE": 0.048017
+    },
+    {
+      "condition": "original_M5",
+      "success_count": 17,
+      "trials": 50,
+      "success_rate": 0.34,
+      "unused_same_task_demo_Action_MSE": 0.047808
+    },
+    {
+      "condition": "old_residual_M5",
+      "success_count": 20,
+      "trials": 50,
+      "success_rate": 0.4,
+      "unused_same_task_demo_Action_MSE": 0.045362
+    },
+    {
+      "condition": "old_residual_M1",
+      "success_count": 16,
+      "trials": 50,
+      "success_rate": 0.32,
+      "unused_same_task_demo_Action_MSE": 0.045493
+    },
+    {
+      "condition": "m5_residual_half",
+      "success_count": 21,
+      "trials": 50,
+      "success_rate": 0.42,
+      "unused_same_task_demo_Action_MSE": 0.043422
+    },
+    {
+      "condition": "m5_f2",
+      "success_count": 9,
+      "trials": 50,
+      "success_rate": 0.18,
+      "unused_same_task_demo_Action_MSE": 0.047407
+    },
+    {
+      "condition": "m1_f2",
+      "success_count": 22,
+      "trials": 50,
+      "success_rate": 0.44,
+      "unused_same_task_demo_Action_MSE": 0.047024
+    },
+    {
+      "condition": "m5_f2_residual",
+      "success_count": 4,
+      "trials": 50,
+      "success_rate": 0.08,
+      "unused_same_task_demo_Action_MSE": 0.044484
+    },
+    {
+      "condition": "m5_value_only",
+      "success_count": 10,
+      "trials": 50,
+      "success_rate": 0.2,
+      "unused_same_task_demo_Action_MSE": 0.05102
+    },
+    {
+      "condition": "entrance_only_M5",
+      "success_count": 5,
+      "trials": 50,
+      "success_rate": 0.1,
+      "unused_same_task_demo_Action_MSE": 0.055114
+    }
+  ],
+  "scope": "Completed performance-search conditions only. Not official STAR reproduction. Same-task heldout demonstrations are not unseen tasks.",
+  "metadata_correction": "m5_f2_residual uses actual F2; old f_layers=6 metadata was corrected in an additive sidecar, original results retained"
+}

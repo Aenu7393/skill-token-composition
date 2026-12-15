@@ -1,0 +1,119 @@
+{
+  "snapshot_JST": "2026-12-15",
+  "model": "D3IL v453, F3x12/G2, P10E10",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "motion_labels": 13,
+  "fit_eval": "Same full DEV100 per seed; descriptive in-sample analysis; no held-out classifier generalization claim",
+  "single_token": "best balanced accuracy among36 using the same data; optimistic descriptive selection",
+  "results": [
+    {
+      "seed": 0,
+      "condition": "単一係数",
+      "classifier": "F3T7",
+      "ACC": 48.620062799537266,
+      "BA": 13.630959142662654,
+      "n": 6051
+    },
+    {
+      "seed": 0,
+      "condition": "全36係数",
+      "classifier": "Z36",
+      "ACC": 76.11964964468683,
+      "BA": 49.73326911940838,
+      "n": 6051
+    },
+    {
+      "seed": 0,
+      "condition": "State履歴",
+      "classifier": "State_history115",
+      "ACC": 79.68930755247067,
+      "BA": 55.699162568384494,
+      "n": 6051
+    },
+    {
+      "seed": 1,
+      "condition": "単一係数",
+      "classifier": "F1T4",
+      "ACC": 64.14848583523283,
+      "BA": 12.952552968184985,
+      "n": 6142
+    },
+    {
+      "seed": 1,
+      "condition": "全36係数",
+      "classifier": "Z36",
+      "ACC": 76.71768153695865,
+      "BA": 45.41075722117351,
+      "n": 6142
+    },
+    {
+      "seed": 1,
+      "condition": "State履歴",
+      "classifier": "State_history115",
+      "ACC": 79.06219472484533,
+      "BA": 45.26649510694808,
+      "n": 6142
+    },
+    {
+      "seed": 2,
+      "condition": "単一係数",
+      "classifier": "F2T6",
+      "ACC": 47.35525375268049,
+      "BA": 13.137179907639423,
+      "n": 5596
+    },
+    {
+      "seed": 2,
+      "condition": "全36係数",
+      "classifier": "Z36",
+      "ACC": 74.80343102215869,
+      "BA": 49.39018027306493,
+      "n": 5596
+    },
+    {
+      "seed": 2,
+      "condition": "State履歴",
+      "classifier": "State_history115",
+      "ACC": 78.39528234453181,
+      "BA": 53.43692996935358,
+      "n": 5596
+    }
+  ],
+  "summary_percent": {
+    "単一係数": {
+      "ACC": {
+        "mean": 53.37460079581686,
+        "sample_sd": 9.351865301273653
+      },
+      "BA": {
+        "mean": 13.240230672829021,
+        "sample_sd": 0.3507468168736211
+      }
+    },
+    "全36係数": {
+      "ACC": {
+        "mean": 75.88025406793473,
+        "sample_sd": 0.9793219286727595
+      },
+      "BA": {
+        "mean": 48.1780688712156,
+        "sample_sd": 2.402693866364448
+      }
+    },
+    "State履歴": {
+      "ACC": {
+        "mean": 79.0489282072826,
+        "sample_sd": 0.6471146034988572
+      },
+      "BA": {
+        "mean": 51.467529214895386,
+        "sample_sd": 5.488081822365071
+      }
+    }
+  },
+  "source_sha256": "b4fa290c43970e23090b15a77f1dfaa7c7c8aa51cad7d023ecfb3f1a5624ba9f"
+}

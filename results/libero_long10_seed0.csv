@@ -1,0 +1,6 @@
+model,success_count,trials,success_rate,checkpoint_epoch
+M1,26,50,0.52,250
+M2,22,50,0.44,250
+M3,15,50,0.3,250
+M4,10,50,0.2,250
+M5,17,50,0.34,250

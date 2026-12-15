@@ -1,0 +1,48 @@
+{
+  "snapshot_JST": "2026-12-15",
+  "assets": [
+    {
+      "file": "assets/mean_sd_seed1_readable.png",
+      "source_artifact": "mean_sd_seed1_readable.png",
+      "sha256": "9704b45076cecadcc775a57507b2db5e219debb0410af9ccfe3abd192d9d9df7",
+      "description": "D3IL v453 seed1, 13 motion labels x36 coefficients, mean and episode SD"
+    },
+    {
+      "file": "assets/layout_reproducibility_seed1.png",
+      "source_artifact": "layout_reproducibility_seed1.png",
+      "sha256": "3bcc9d44920bd3b03700cfc993465d1d430167d543b0a4fc5097d2c841444355",
+      "description": "D3IL v453 seed1, response consistency across saved layout groups"
+    },
+    {
+      "file": "assets/single_token_effects_large.png",
+      "source_artifact": "single_token_effects_large.png",
+      "sha256": "5327f0bbd00fc49abf7b1c14f6c1df81c848b859127abf6d15af1f331e436819",
+      "description": "D3IL v453 seed0, commanded Action sensitivity, not measured physical motion"
+    },
+    {
+      "file": "assets/v28_endpoint_red.png",
+      "source_artifact": "v28_endpoint_red.png",
+      "sha256": "2ca66109878dcdb7c688a7b728ae23a72beae6408a64a6513715a2d0263d2bc8",
+      "description": "Separate D3IL v28 parent-bank intervention, one representative receiver state"
+    },
+    {
+      "file": "assets/v28_endpoint_blue.png",
+      "source_artifact": "v28_endpoint_blue.png",
+      "sha256": "63cd2f921fea0bed6400e0e36bbc17828020415e69b8f051cdefb4a751316da8",
+      "description": "Same representative v28 receiver state with other saved parent"
+    },
+    {
+      "file": "results/d3il_activation_classification.json",
+      "source_artifact": "original_statistics_evidence_metadata.json",
+      "source_sha256": "b4fa290c43970e23090b15a77f1dfaa7c7c8aa51cad7d023ecfb3f1a5624ba9f",
+      "description": "Descriptive classification results, averaged across3seeds"
+    }
+  ],
+  "definitions": {
+    "D3IL_motion_labels": "Post-hoc geometric/kinematic proxies, not direct contact/grasp success measurements",
+    "D3IL_SD": "Sample SD across episode-level motion means, not time SD or uncertainty of a population mean",
+    "LIBERO_success": "env.check_success on same official init0..4, all10 tasks, fixed final checkpoints"
+  },
+  "new_training_for_release": false,
+  "new_rollouts_for_release": false
+}

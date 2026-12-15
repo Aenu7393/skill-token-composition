@@ -1,0 +1,339 @@
+{
+  "snapshot_JST": "2026-12-15",
+  "status": "completed_seed0_pilot_not_paper_reproduction",
+  "suite": "libero_10 (LIBERO-Long)",
+  "training_demos_per_task": 20,
+  "training_tasks": 10,
+  "training_seed": 0,
+  "Stage1_epochs": 100,
+  "Stage2_epochs": 250,
+  "H": 10,
+  "P": 8,
+  "E": 2,
+  "max_policy_actions": 600,
+  "official_init_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "models": [
+    {
+      "model": "M1",
+      "success_count": 26,
+      "trials": 50,
+      "success_rate": 0.52,
+      "checkpoint_epoch": 250,
+      "checkpoint_sha256": "eab5697e4b121a0209aa8911b72d2685db3d67668f9076cfbe1f0b762bdd20f4",
+      "by_task": [
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "trials": 5,
+          "success_count": 5
+        },
+        {
+          "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "trials": 5,
+          "success_count": 3
+        },
+        {
+          "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+          "trials": 5,
+          "success_count": 3
+        },
+        {
+          "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "trials": 5,
+          "success_count": 4
+        }
+      ],
+      "source_summary_sha256": "471deaeab2da8ae757d290110a70b0c26f08bfa8c6f1a3253e6d53ac1d04c937",
+      "source_id": "libero_long10_token_structure_pilot_seed0_20261214_01/cases/proposal_M1/evaluation5/summary.json"
+    },
+    {
+      "model": "M2",
+      "success_count": 22,
+      "trials": 50,
+      "success_rate": 0.44,
+      "checkpoint_epoch": 250,
+      "checkpoint_sha256": "c8b3283baba46c2e2014b51bcec9be72e28d2d2a81dbd3e6270d1bd30f97555c",
+      "by_task": [
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "trials": 5,
+          "success_count": 5
+        },
+        {
+          "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "trials": 5,
+          "success_count": 3
+        }
+      ],
+      "source_summary_sha256": "5a1899688febf470be7dca9b5e4dc23506d825b685ad270df57408f07756b90a",
+      "source_id": "libero_long10_token_structure_pilot_seed0_20261214_01/cases/proposal_M2/evaluation5/summary.json"
+    },
+    {
+      "model": "M3",
+      "success_count": 15,
+      "trials": 50,
+      "success_rate": 0.3,
+      "checkpoint_epoch": 250,
+      "checkpoint_sha256": "32ccbbee8c1c94e06b0cfd8b826674ca2cfa8e0794c233446083299adff490ce",
+      "by_task": [
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "trials": 5,
+          "success_count": 5
+        },
+        {
+          "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "trials": 5,
+          "success_count": 1
+        }
+      ],
+      "source_summary_sha256": "2e5081375a189e58262bd90847956b044aebf11f892d5940a19f97cdff2e8943",
+      "source_id": "libero_long10_token_structure_pilot_seed0_20261214_01/cases/proposal_M3/evaluation5/summary.json"
+    },
+    {
+      "model": "M4",
+      "success_count": 10,
+      "trials": 50,
+      "success_rate": 0.2,
+      "checkpoint_epoch": 250,
+      "checkpoint_sha256": "053b6b1f7c96bb706f3654fd2fa4c5bebc1fa326fe889a44bcb04c17b965c132",
+      "by_task": [
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "trials": 5,
+          "success_count": 0
+        }
+      ],
+      "source_summary_sha256": "aca903855ccc4bd06a9b350fc901529762a52838c34463dc8fac30f0e6af349d",
+      "source_id": "libero_long10_token_structure_pilot_seed0_20261214_01/cases/proposal_M4/evaluation5/summary.json"
+    },
+    {
+      "model": "M5",
+      "success_count": 17,
+      "trials": 50,
+      "success_rate": 0.34,
+      "checkpoint_epoch": 250,
+      "checkpoint_sha256": "61403ad113d3eb9783c104f56f3626ba945895daa3dbf245ea6e251b191358e0",
+      "by_task": [
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+          "trials": 5,
+          "success_count": 1
+        },
+        {
+          "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+          "trials": 5,
+          "success_count": 3
+        },
+        {
+          "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+          "trials": 5,
+          "success_count": 4
+        },
+        {
+          "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+          "trials": 5,
+          "success_count": 3
+        },
+        {
+          "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+          "trials": 5,
+          "success_count": 0
+        },
+        {
+          "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+          "trials": 5,
+          "success_count": 2
+        },
+        {
+          "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+          "trials": 5,
+          "success_count": 1
+        }
+      ],
+      "source_summary_sha256": "c347ecf28d9021d6f994338c3ebdee84fdf67b0eda0c4062c79b5f80e0c364db",
+      "source_id": "libero_long10_token_structure_pilot_seed0_20261214_01/cases/proposal_M5/evaluation5/summary.json"
+    }
+  ],
+  "limitations": [
+    "single training seed; five rollouts per task",
+    "not an official STAR/QueST paper reproduction",
+    "no demonstrated overall success-rate advantage for M5",
+    "unused demonstrations of known tasks are not unseen tasks"
+  ]
+}
